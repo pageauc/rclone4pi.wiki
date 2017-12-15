@@ -1,16 +1,18 @@
 ## rclone 4 Raspberry Pi computer
 
+* [Introduction](https://github.com/pageauc/rclone4pi/wiki/Home#introduction) 
 * [Quick Install](https://github.com/pageauc/rclone4pi/wiki/Home#quick-install)
 * [Manual Install](https://github.com/pageauc/rclone4pi/wiki/Home#manual-install)
-* [Introduction](https://github.com/pageauc/rclone4pi/wiki/Home#introduction)  
-* [Installation](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-install-rclone)  
+* [Upgrade]() 
 * [Configure a Remote Storage Service](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-setup-a-remote-service-using-rclone)   
 * [Testing](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-automate-rclone)  
 
-***NOTICE:***  rclone is now the current rclone4pi default installed by rclone4pi-install.sh. If previous /usr/local/bin/gdrive file exist is will remain. If rclone not already installed see [install](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-install-rclone) and [configure](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-setup-a-remote-service-using-rclone) rclone per instructions below.
+## Introduction
+Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update rclone4pi media folders/files to one or more remote services. For more information about rclone See  
+ https://rclone.org/ and/or https://github.com/ncw/rclone
 
-### Quick Install
+## Quick Install
 Copy and paste curl command below into logged in RPI putty SSH session
 
     curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
@@ -27,31 +29,12 @@ From a logged in putty SSH or RPI Terminal session execute commands below
     chmod +x rclone-sync.sh
     ./rclone-install.sh    # Run Install Script.  You may review script first.
 
-### Introduction
-Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update rclone4pi media folders/files to one or more remote services. For more information about rclone See  
- https://rclone.org/ and/or https://github.com/ncw/rclone
-    
-### How to Install rclone
-The rclone-install.sh script. To run the install script from rclone4pi folder, execute the following commands
-
-    cd ~/rclone4pi
-    ./rclone-install.sh
-    
-To install a remote storage service, follow [wiki](https://github.com/pageauc/rclone4pi/wiki/How-to-Setup-rclone#how-to-configure-a-remote-service-using-rclone) or basic script instructions after install is complete. ***Note*** Instructions were tested with google drive. You will need to follow slightly different prompt instructions for other remote storage services.
-
-***Manual Install***   
-You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
-
-    wget -O rclone-install.sh -q --show-progress https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh
-    chmod +x rclone-install.sh
-    ./rclone-install.sh
-
-***Upgrade***
+## Upgrade
 To upgrade/repair existing installation specify any parameter eg.
 
     ./rclone-install.sh upgrade 
-
-### How to Configure a remote service using rclone
+    
+## How to Configure a remote service using rclone
 To configure one rclone remote storage service on a raspbery pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 ***Example Steps for Google Drive***    
@@ -72,7 +55,7 @@ To configure one rclone remote storage service on a raspbery pi computer follow 
  
 For more details see [https://rclone.org/drive/](https://rclone.org/drive/)
 
-### How to Test rclone
+## How to Test rclone
 To test connection to remote service. Execute the following command where ***gdmedia:*** is the name you gave your remote storage service. After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
 
 list All files on remote storage service
@@ -89,7 +72,7 @@ To get command help, type ***rclone*** with no parameters or ***rclone --help***
 From RPI Folder media/motion
 To remote service name gdmedia: and media/motion folder
 
-    rclone sync -v /home/pi/rclone4pi/media/motion gdmedia:media/motion
+    rclone sync -v /home/pi/rpi-sync gdmedia:/rpi-sync
 
 ***Important*** If the media/motion folder has a large number of files and you just want recent status then edit rclone4pi config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
