@@ -70,7 +70,7 @@ To get command help, type ***rclone*** with no parameters or ***rclone --help***
 
 ***Example sync*** 
 From RPI Folder rpi-sync
-To remote service name gdmedia: and rpi-sync folder
+To remote service name gdmedia: and rpi-sync folder.  This will make local source folder identical to remote destination. ***WARNING** It will delete files on remote that do not exist locally and update/change remote files to be the same as local version.
 
     rclone sync -v /home/pi/rpi-sync gdmedia:/rpi-sync
 
