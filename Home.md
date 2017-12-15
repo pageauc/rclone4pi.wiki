@@ -62,7 +62,7 @@ For more Setup Details see
 * [Backblaze B2](https://rclone.org/b2/)  
 * [Box](https://rclone.org/box/)  
 
-For a Full list Select ***Storage Systems*** pull down menu at top of [rclone.org Home Page](https://rclone.org/).
+For a Full list Select [***Storage Systems*** pull down menu at top of rclone.org Home Page](https://rclone.org/).
 
 ## How to Test rclone
 To test connection to remote service. Execute the following command where ***gdmedia:*** is the name you gave your remote storage service. After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
