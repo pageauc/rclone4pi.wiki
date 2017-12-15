@@ -1,6 +1,7 @@
 ## rclone 4 Raspberry Pi computer
 
 * [Quick Install](https://github.com/pageauc/rclone4pi/wiki/Home#quick-install)
+* [Manual Install](https://github.com/pageauc/rclone4pi/wiki/Home#manual-install)
 * [Introduction](https://github.com/pageauc/rclone4pi/wiki/Home#introduction)  
 * [Installation](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-install-rclone)  
 * [Configure a Remote Storage Service](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-setup-a-remote-service-using-rclone)   
@@ -13,6 +14,17 @@
 Copy and paste curl command below into logged in RPI putty SSH session
 
     curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
+
+## Manual Install
+Using logged in putty SSH or RPI Terminal session execute commands below
+
+    cd ~
+    mkdir -p rpi-sync    
+    wget -O rclone-install.sh https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh   
+    wget -O rclone-sync.sh https://raw.github.com/pageauc/rclone4pi/master/rclone-sync.sh   
+    wget -O rpi-sync/Readme.md https://raw.github.com/pageauc/rclone4pi/master/Readme.md
+    chmod +x rclone-install.sh
+    chmod +x rclone-sync.sh
 
 ### Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update rclone4pi media folders/files to one or more remote services. For more information about rclone See  
