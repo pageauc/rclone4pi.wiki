@@ -9,7 +9,7 @@
 * [Automate](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-automate-rclone)  
 
 ## Introduction
-Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update manage folders/files between your raspberry pi camputer and e remote storage service(s). For more information about Rclone See https://rclone.org and Github Repo https://github.com/ncw/rclone
+Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update manage folders/files between your raspberry pi camputer and e remote storage service(s). For more information about Rclone See https://rclone.org and GitHub Repo https://github.com/ncw/rclone
 
 ## Quick Install
 Copy and paste curl command below into logged in RPI putty SSH session
