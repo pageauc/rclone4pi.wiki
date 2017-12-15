@@ -1,4 +1,4 @@
-## rclone 4 Raspberry Pi computer
+## Rclone 4 Raspberry Pi computer
 
 * [Introduction](https://github.com/pageauc/rclone4pi/wiki/Home#introduction) 
 * [Quick Install](https://github.com/pageauc/rclone4pi/wiki/Home#quick-install)
@@ -41,16 +41,17 @@ To configure one rclone remote storage service on a raspbery pi computer follow 
 
       rclone config
 
-2 Select new, At ***name>*** enter service name eg gdmedia, At ***Storage>*** enter number for google drive   
-3 Follow prompts and accept defaults where appropriate.  
-4 At ***Use auto config?*** select n  
-5 rclone will display a long url at ***link:*** prompt.    
-6 On RPI SSH session, click and hold left mouse button and highlight https url after ***link:*** (do not press enter key)    
-7 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
-8 On computer web browser service security web page, Select user if appropriate then confirm access. An Long verification code will be displayed. Use Mouse to highlight and copy verification code    
-9 On RPI SSH session right click at prompt ***Enter verification code>*** and paste verification code, Enter to accept
-10 Select n for Configure this as a team drive?
-11 Review and accept when prompted.
+2 Select new, At ***name>*** prompt, Enter your choice of service name eg gdmedia
+3 At ***Storage>*** prompt enter number for google drive   
+4 Follow prompts and accept defaults where appropriate.  
+5 At ***Use auto config?*** select n  
+6 rclone will display a long url at **link:** prompt.    
+7 On RPI SSH session, click and hold left mouse button and highlight https url after ***link:*** (do not press enter key)    
+8 On computer web browser that is logged into service, right click, paste and go on browser url bar.  
+9 On computer web browser service security web page, Select user account if appropriate. On service security web page confirm access. On confirmation page a Long verification code will be displayed. Use Mouse to highlight and copy verification code    
+10 On RPI SSH session right click at prompt ***Enter verification code>*** and right click paste verification code, Enter to accept
+11 At **team drive?** prompt Select n if the drive is not part of a team 
+12 Review and accept settings when prompted.
  
 For more details see [https://rclone.org/drive/](https://rclone.org/drive/)
 
