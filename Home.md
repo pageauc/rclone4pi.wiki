@@ -16,7 +16,7 @@ Copy and paste curl command below into logged in RPI putty SSH session
     curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
 
 ## Manual Install
-Using logged in putty SSH or RPI Terminal session execute commands below
+From a logged in putty SSH or RPI Terminal session execute commands below
 
     cd ~
     mkdir -p rpi-sync    
@@ -25,6 +25,7 @@ Using logged in putty SSH or RPI Terminal session execute commands below
     wget -O rpi-sync/Readme.md https://raw.github.com/pageauc/rclone4pi/master/Readme.md
     chmod +x rclone-install.sh
     chmod +x rclone-sync.sh
+    ./clone-install.sh    # Run Install Script.  You may review script first.
 
 ### Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update rclone4pi media folders/files to one or more remote services. For more information about rclone See  
