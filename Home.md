@@ -48,8 +48,9 @@ To configure one rclone remote storage service on a raspbery pi computer follow 
 * rclone will display a long url at **link:** prompt.    
 * On RPI SSH session, click and hold left mouse button and highlight https url after ***link:*** (do not press enter key)    
 * On computer web browser that is logged into service, right click, paste and go on browser url bar.  
-* On computer web browser service security web page, Select user account if appropriate. On service security web page confirm access. On confirmation page a Long verification code will be displayed. Use Mouse to highlight and copy verification code    
-* On RPI SSH session right click at prompt ***Enter verification code>*** and right click paste verification code, Enter to accept  
+* On computer web browser service security web page, Select user account if appropriate. On service security web page confirm access.   
+* On confirmation page a Long verification code will be displayed. Use mouse left button to highlight code then right click to copy verification code.    
+* On RPI SSH session at prompt ***Enter verification code>*** right click, paste verification code then Enter to accept  
 * At **team drive?** prompt Select n if the drive is not part of a team   
 * Review and accept settings when prompted.  
  
