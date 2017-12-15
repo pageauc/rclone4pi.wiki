@@ -69,7 +69,7 @@ list directories
 To get command help, type ***rclone*** with no parameters or ***rclone --help***
 
 ***Example sync*** 
-From RPI Folder media/motion
+From RPI Folder rpi-sync
 To remote service name gdmedia: and rpi-sync folder
 
     rclone sync -v /home/pi/rpi-sync gdmedia:/rpi-sync
