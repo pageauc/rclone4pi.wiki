@@ -1,4 +1,4 @@
-## rclone4pi - Setup and Configure rclone on a Raspberry Pi computer
+### rclone4pi - Setup and Configure rclone on a Raspberry Pi computer
 
 * [Introduction](https://github.com/pageauc/rclone4pi/wiki/Home#introduction) 
 * [Quick Install](https://github.com/pageauc/rclone4pi/wiki/Home#quick-install)
