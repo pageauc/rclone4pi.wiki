@@ -60,6 +60,7 @@ For more Setup Details see
 * [Amazon S3](https://rclone.org/s3/)  
 * [Microsoft OneDrive](https://rclone.org/onedrive/)  
 * [Backblaze B2](https://rclone.org/b2/)  
+* [Box](https://rclone.org/box/)  
 
 For a Full list Select ***Storage Systems*** pull down menu at top of [rclone.org Home Page](https://rclone.org/).
 
