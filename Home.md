@@ -16,7 +16,7 @@ Use mouse left button to highlight curl command in code box below. Right click i
 
     curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
 
-This will install rcone-install.sh, rclone-sync.sh and create a subfolder rpi-sync in users home eg. /home/pi
+This will install **rclone-install.sh**, **rclone-sync.sh** and create a subfolder **rpi-sync** in users home eg. /home/pi
 
 ## Manual Install
 From a logged in putty SSH or RPI Terminal session execute commands below
