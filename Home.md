@@ -3,7 +3,7 @@
 * [Introduction](https://github.com/pageauc/rclone4pi/wiki/Home#introduction) 
 * [Quick Install](https://github.com/pageauc/rclone4pi/wiki/Home#quick-install)
 * [Manual Install](https://github.com/pageauc/rclone4pi/wiki/Home#manual-install)
-* [Upgrade]() 
+* [Upgrade](https://github.com/pageauc/rclone4pi/wiki#upgrade) 
 * [Configure a Remote Storage Service](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-setup-a-remote-service-using-rclone)   
 * [Testing](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-test-rclone)  
 * [Automate](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-automate-rclone)  
