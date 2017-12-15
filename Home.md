@@ -53,7 +53,15 @@ To configure one rclone remote storage service on a raspbery pi computer follow 
 11 At **team drive?** prompt Select n if the drive is not part of a team 
 12 Review and accept settings when prompted.
  
-For more details see [https://rclone.org/drive/](https://rclone.org/drive/)
+For more setup details see
+* [Google Drive](https://rclone.org/drive/)     
+* [Drop Box](https://rclone.org/dropbox/)  
+* [Amazon Drive](https://rclone.org/amazonclouddrive/)  
+* [Amazon S3](https://rclone.org/s3/)  
+* [Microsoft OneDrive](https://rclone.org/onedrive/)  
+* [Backblaze B2](https://rclone.org/b2/)  
+
+For a Full list Select **Storage Systems** pull down menu on [rclone.org Home Page](https://rclone.org/).
 
 ## How to Test rclone
 To test connection to remote service. Execute the following command where ***gdmedia:*** is the name you gave your remote storage service. After a short delay this will list the files and folders in the root of your remote drive. ***Note*** Remote Paths are specified as ***remote:path*** where ***remote:*** is name you gave remote storage service. 
