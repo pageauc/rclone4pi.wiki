@@ -34,7 +34,7 @@ To upgrade/repair existing installation specify any parameter eg.
 
     ./rclone-install.sh upgrade 
     
-## How to Configure a remote service using rclone
+## How to Configure a Remote Storage Service
 To configure one rclone remote storage service on a raspbery pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one.
 
 ***Example Steps for Google Drive***    
@@ -70,11 +70,9 @@ To get command help, type ***rclone*** with no parameters or ***rclone --help***
 
 ***Example sync*** 
 From RPI Folder media/motion
-To remote service name gdmedia: and media/motion folder
+To remote service name gdmedia: and rpi-sync folder
 
     rclone sync -v /home/pi/rpi-sync gdmedia:/rpi-sync
-
-***Important*** If the media/motion folder has a large number of files and you just want recent status then edit rclone4pi config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
 ### How to Automate rclone
 
