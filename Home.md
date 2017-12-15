@@ -41,7 +41,7 @@ To configure one rclone remote storage service on a raspbery pi computer follow 
 
       rclone config
 
-2 Select new, At ***name>*** prompt, Enter your choice of service name eg gdmedia
+2 Select new, At ***name>*** prompt, Enter your choice of service name eg gdmedia   
 3 At ***Storage>*** prompt enter number for google drive   
 4 Follow prompts and accept defaults where appropriate.  
 5 At ***Use auto config?*** select n  
