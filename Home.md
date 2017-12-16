@@ -12,7 +12,8 @@
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update and manage folders/files between your raspberry pi computer and remote cloud storage service(s). For more information about Rclone See https://rclone.org and GitHub Repo https://github.com/ncw/rclone
 
 ## Quick Install
-Use mouse left button to highlight curl command in code box below. Right click in highlighted area then select Copy. On RPI putty or terminal session right click, select paste then Enter to download and run script
+Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.
+Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.
 
     curl -L https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh | bash
 
