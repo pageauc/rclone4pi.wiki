@@ -59,7 +59,7 @@ To configure one rclone remote storage service on a raspbery pi computer follow 
 For more Setup Details see
 * [Google Drive](https://rclone.org/drive/)     
 * [Drop Box](https://rclone.org/dropbox/)  
-* [Amazon Drive](https://rclone.org/amazonclouddrive/)  
+* [Amazon Drive](https://rclone.org/amazonclouddrive/) Note: Currently Not Working by Amazon   
 * [Amazon S3](https://rclone.org/s3/)  
 * [Microsoft OneDrive](https://rclone.org/onedrive/)  
 * [Backblaze B2](https://rclone.org/b2/)  
