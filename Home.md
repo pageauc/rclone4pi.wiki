@@ -105,9 +105,9 @@ The best way to automate rclone is to add a crontab entry to run rclone-sync.sh 
 
     sudo crontab -e
     
-Add entry to the crontab similar to below. If using nano ctrl-x y to save changes and exit.
+Add entry to the crontab similar to below. Make sure to include the quotes around command.  To save crontab entry. I you are using nano editor press ctrl-x y to save crontab changes and exit.
 
     */5 * * * * su pi -c "/home/pi/rclone-sync.sh" > /dev/null 2>&1
 
-This will run rclone-sync.sh every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
+This will run rclone-sync.sh as pi user every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
 
