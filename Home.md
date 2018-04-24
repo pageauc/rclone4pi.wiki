@@ -95,9 +95,13 @@ To avoid multiple instances of rclone running, a small batch file called rclone-
 Edit variables for source, destination, remote storage name as required
 ctrl-x y to save and exit nano editor
 
-Test script per commands below. After a short delay you should see sync progress.
-
+Run the test script per commands below. After a short delay you should see sync progress.
+Default script will sync contents of the ***rpi-sync*** folder into the remote service into a ***syncdemo*** folder.
+   
+    cd ~/rpi-sync
     ./rclone-sync.sh
+
+You should copy the rpi-sync.sh script to another name and modify for your own purposes.
 
 The best way to automate rclone is to add a crontab entry to run rclone-sync.sh at regular intervals. See example below
 
