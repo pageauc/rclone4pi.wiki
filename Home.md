@@ -89,7 +89,7 @@ To remote service name gdmedia: and rpi-sync folder.  This will make local sourc
 
 To avoid multiple instances of rclone running, a small batch file called rclone-sync.sh will only allow one instance to run. Run commands below to edit the rclone-sync.sh script variables.
 
-    cd ~
+    cd ~/rpi-sync
     nano rclone-sync.sh
 
 Edit variables for source, destination, remote storage name as required
