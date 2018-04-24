@@ -23,12 +23,9 @@ Command above will install **rclone-install.sh**, **rclone-sync.sh** and create 
 From a logged in putty SSH or RPI Terminal session execute commands below
 
     cd ~
-    mkdir -p rpi-sync    
-    wget -O rclone-install.sh https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh   
-    wget -O rclone-sync.sh https://raw.github.com/pageauc/rclone4pi/master/rclone-sync.sh   
-    wget -O rpi-sync/Readme.md https://raw.github.com/pageauc/rclone4pi/master/Readme.md
+    wget -O rclone-install.sh https://raw.github.com/pageauc/rclone4pi/master/rclone-install.sh  
+    more rclone-install.sh  # Review what script does if required 
     chmod +x rclone-install.sh
-    chmod +x rclone-sync.sh
     ./rclone-install.sh    # Run Install Script.  You may review script first.
 
 ## Upgrade
