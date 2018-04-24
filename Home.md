@@ -31,6 +31,7 @@ From a logged in putty SSH or RPI Terminal session execute commands below
 ## Upgrade
 To upgrade/repair existing installation specify any parameter eg.
 
+    cd ~/rpi-sync
     ./rclone-install.sh upgrade 
     
 ## How to Configure a Remote Storage Service
