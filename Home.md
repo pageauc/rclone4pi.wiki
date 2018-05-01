@@ -130,3 +130,4 @@ To remove rclone command and man pages just delete the files per the following c
 
     sudo rm /usr/bin/rclone
     sudo rm /usr/local/share/man/man1/rclone.1
+
