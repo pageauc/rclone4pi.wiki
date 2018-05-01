@@ -6,7 +6,8 @@
 * [Upgrade](https://github.com/pageauc/rclone4pi/wiki#upgrade) 
 * [How to Configure a Remote Storage Service](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service)   
 * [Testing](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-test-rclone)  
-* [Automate](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-automate-rclone)  
+* [How to Automate](https://github.com/pageauc/rclone4pi/wiki/Home#how-to-automate-rclone)  
+* [How to Remove RClone](https://github.com/pageauc/rclone4pi/wiki#how-to-remove-rclone)
 
 ## Introduction
 Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update and manage folders/files between your raspberry pi computer and remote cloud storage service(s). For more information about Rclone See https://rclone.org and GitHub Repo https://github.com/ncw/rclone
