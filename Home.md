@@ -115,7 +115,7 @@ Add entry to the crontab similar to below. Make sure to include the quotes aroun
 This will run rclone-sync.sh as pi user every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
 
 ## How to Remove RClone
-To delete rclone config files
+To delete rclone config files. List the current RClone configuration path with the following command
 
     rclone config file
 
