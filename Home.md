@@ -124,7 +124,7 @@ per example below.  This will remove credentials to your remote storage services
 ***IMPORTANT*** After deletion you will no longer have access to your remote storage services and will need to
 recreate them again.
 
-   sudo rm /home/pi/.config/rclone/rclone.conf
+    sudo rm /home/pi/.config/rclone/rclone.conf
 
 To remove rclone command and man pages just delete the files per the following commands
 
