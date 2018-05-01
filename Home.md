@@ -85,7 +85,7 @@ To remote service name gdmedia: and rpi-sync folder.  This will make local sourc
 
     rclone sync -v /home/pi/rpi-sync gdmedia:/rpi-sync
 
-### How to Automate rclone
+## How to Automate rclone
 
 To avoid multiple instances of rclone running, a small batch file called rclone-sync.sh will only allow one instance to run. Run commands below to edit the rclone-sync.sh script variables.
 
@@ -113,3 +113,8 @@ Add entry to the crontab similar to below. Make sure to include the quotes aroun
 
 This will run rclone-sync.sh as pi user every five minutes and make the remote folder identical to the source folder.  You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
 
+## How to Remove RClone
+To remove rclone just delete the files per the following commands
+
+sudo rm /usr/bin/rclone
+sudo rm /usr/local/share/man/man1/rclone.1
