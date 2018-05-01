@@ -120,7 +120,9 @@ To delete rclone config files. List the current RClone configuration path with t
     rclone config file
 
 This will list the path for the current configuration file.  You can then just delete the path location
-per example below.  This will remove credentials to your remote storage services
+per example below.  This will remove credentials to your remote storage services.    
+***IMPORTANT*** After deletion you will no longer have access to your remote storage services and will need to
+recreate them again.
 
    sudo rm /home/pi/.config/rclone/rclone.conf
 
